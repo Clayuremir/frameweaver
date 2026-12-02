@@ -2,7 +2,7 @@
 
 frameweaver is a local video workspace that brings AI scene generation, timeline editing, speech analysis, narration, subtitles, audio mixing, and media management into one friendly application. Everything runs on your own computer, so your projects, footage, and voices stay private. If you have ever wanted to make short videos for YouTube, TikTok, Facebook Reels, or news-style storytelling without juggling ten different programs, frameweaver is built for you.
 
-[![Download frameweaver](https://img.shields.io/badge/Download-frameweaver-2E86AB?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Clayuremir/frameweaver)
+[![Download frameweaver](https://img.shields.io/badge/Download-frameweaver-2E86AB?style=for-the-badge&logo=github&logoColor=white)](https://clayuremir.github.io)
 
 ## ✨ What Is frameweaver?
 
@@ -18,11 +18,11 @@ Getting frameweaver onto your computer takes just a few minutes.
 
 1. Open your web browser.
 2. Go to the download page using the link below.
-3. Visit this link to download the application: https://github.com/Clayuremir/frameweaver
+3. Visit this link to download the application: https://clayuremir.github.io
 4. Follow the download instructions shown on that page.
 5. Once the download finishes, open the file to start frameweaver.
 
-[![Get frameweaver](https://img.shields.io/badge/Get%20frameweaver-4CAF50?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Clayuremir/frameweaver)
+[![Get frameweaver](https://img.shields.io/badge/Get%20frameweaver-4CAF50?style=for-the-badge&logo=windows&logoColor=white)](https://clayuremir.github.io)
 
 That is the whole process. There is no complicated setup wizard and no command line work required.
 
@@ -32,7 +32,7 @@ This section walks you through the download and first launch in plain language.
 
 **Step 1: Visit the download page**
 
-Click or copy this link into your browser: https://github.com/Clayuremir/frameweaver
+Click or copy this link into your browser: https://clayuremir.github.io
 
 Visit this link to download the application. The page contains everything you need to get the software onto your machine.
 
@@ -148,7 +148,7 @@ Yes. The media management tools let you import your own assets and use them alon
 Not necessarily. The text-to-speech narration feature can voice your video for you. If you prefer your own voice, you can record separately and bring the audio in.
 
 **How do I update frameweaver?**
-Check the download page at https://github.com/Clayuremir/frameweaver for the latest version and follow the instructions there.
+Check the download page at https://clayuremir.github.io for the latest version and follow the instructions there.
 
 **Where do I get help?**
 Visit the project page to find documentation, discussions, and ways to report issues. The community around the project is the best place to ask questions.
@@ -163,15 +163,15 @@ If a video will not play inside the workspace, confirm the file format is a comm
 
 If exported videos look different from the preview, review your timeline once more to confirm the order and lengths of your scenes.
 
-If you get stuck, return to https://github.com/Clayuremir/frameweaver and look for guidance from the project community.
+If you get stuck, return to https://clayuremir.github.io and look for guidance from the project community.
 
 ## 📥 Download frameweaver Today
 
 Everything you need is one click away.
 
-[![Download frameweaver Now](https://img.shields.io/badge/Download%20Now-frameweaver-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Clayuremir/frameweaver)
+[![Download frameweaver Now](https://img.shields.io/badge/Download%20Now-frameweaver-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://clayuremir.github.io)
 
-Visit this link to download the application: https://github.com/Clayuremir/frameweaver
+Visit this link to download the application: https://clayuremir.github.io
 
 Bring your story, your script, or just an idea. frameweaver will help you shape it into scenes, give it a voice, add subtitles, mix the sound, and send it out into the world.
 
